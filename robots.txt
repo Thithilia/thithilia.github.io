@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thithilia.github.io/Hub-for-Exploration-Opportunities/sitemap.xml
